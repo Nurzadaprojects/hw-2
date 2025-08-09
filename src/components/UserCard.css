@@ -1,0 +1,23 @@
+.user-card {
+    width: 220px;
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px solid #ccc;
+    background-color: #f9f9f9;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.user-card.active {
+    border-color: pink;
+    background-color: hotpink;
+}
+
+.user-card.inactive {
+    border-color: pink;
+    background-color: navajowhite;
+}
+
+.status {
+    font-weight: bold;
+}
